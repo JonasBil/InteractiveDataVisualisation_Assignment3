@@ -5,3 +5,6 @@ dist/
 .vscode/
 .env
 *.docx
+
+app/src/data.json
+scripts/data.json
